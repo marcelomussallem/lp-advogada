@@ -1,0 +1,111 @@
+.about-section {
+    padding: 40px 0;
+    background-color: var(--bg-dark-soft);
+    font-family: "Poppins", sans-serif;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+    gap: 50px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--btn-bg);
+    color: var(--text-primary);
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--btn-bg-hover);
+    color: var(--text-primary);
+}
+
+.about-image-side {
+    flex: 1;
+    min-height: 300px;
+}
+
+.about-image {
+    width: auto;
+    height: 85%;
+    max-width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    filter: drop-shadow(0 0 10px var(--shadow-image));
+    /* mask faz a imagem desaparecer suavemente na base */
+    mask-image: linear-gradient(to bottom, black, black 90%, transparent);
+    -webkit-mask-image: linear-gradient(to bottom, black, black 90%, transparent);
+}
+
+.about-content-side {
+    flex: 1;
+}
+
+.about-tag {
+    display: block;
+    color: var(--brand-300);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.about-content-side h2 {
+    font-size: clamp(28px, 2.5vw + 1px, 36px);
+    color: var(--text-inverse);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.about-content-side p {
+    color: var(--text-inverse);
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* mobile e tablet até 1024px */
+@media (max-width: 62.5rem) {
+    .about-container {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    /* imagem vai pra baixo do texto no mobile */
+    .about-image-side {
+        order: 2;
+        min-height: auto;
+    }
+
+    .about-content-side {
+        order: 1;
+    }
+
+    .about-image {
+        max-width: 80%;
+        margin: 0 auto;
+    }
+
+    .about-tag {
+        font-size: 18px;
+    }
+
+    .about-content-side h2 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .about-content-side p {
+        font-size: 16px;
+    }
+}

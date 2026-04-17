@@ -1,0 +1,195 @@
+.services-section {
+    padding: clamp(1.875rem, 3vw, 2.5rem) 0;
+    background-color: var(--bg-dark);
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.services-title {
+    text-align: center;
+    font-size: clamp(1.75rem, 2.5vw, 2.25rem);
+    color: var(--text-inverse);
+    margin-bottom: clamp(0.5rem, 1vw, 0.625rem);
+}
+
+.services-subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: var(--text-inverse);
+    margin-bottom: 50px;
+}
+
+.highlight {
+    background: linear-gradient(135deg, var(--brand-300), var(--brand-700));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.carousel-services {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: clamp(0.625rem, 1.5vw, 1.25rem);
+}
+
+.carousel-container {
+    overflow: hidden;
+    width: 100%;
+}
+
+.carousel-track {
+    display: flex;
+    gap: clamp(0.938rem, 2vw, 1.875rem);
+    transition: transform 0.5s ease;
+}
+
+.service-card {
+    min-width: clamp(15.625rem, 30vw, 17.5rem);
+    background: var(--bg-dark-soft);
+    border-radius: 0.938rem;
+    padding: 30px 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, var(--brand-300) 0%, var(--brand-700) 100%);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 30px;
+    color: var(--text-primary);
+}
+
+.service-card h3 {
+    font-size: 20px;
+    color: var(--brand-300);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: var(--text-inverse);
+    line-height: 1.6;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card-btn {
+    display: block;
+    text-align: center;
+    background-color: var(--brand-500);
+    color: var(--text-primary);
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.card-btn:hover {
+    background-color: var(--brand-700);
+}
+
+.carousel-arrow-left,
+.carousel-arrow-right {
+    width: clamp(2.5rem, 4vw, 3.125rem);
+    height: clamp(2.5rem, 4vw, 3.125rem);
+    border-radius: 50px;
+    border: none;
+    background-color: var(--brand-500);
+    color: var(--text-primary);
+    font-size: clamp(1rem, 1.8vw, 1.25rem);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-arrow-left:hover,
+.carousel-arrow-right:hover {
+    background-color: var(--brand-700);
+    transform: scale(1.1);
+}
+
+.carousel-arrow-left:active,
+.carousel-arrow-right:active {
+    transform: scale(0.95);
+}
+
+/* mobile e tablet até 1024px */
+@media (max-width: 62.5rem) {
+    .services-section {
+        padding: clamp(1.5rem, 2.5vw, 1.875rem) 0;
+    }
+
+    .services-title {
+        font-size: clamp(1.5rem, 2.2vw, 1.75rem);
+        margin-bottom: 8px;
+    }
+
+    .services-subtitle {
+        font-size: clamp(0.938rem, 1.4vw, 1rem);
+        margin-bottom: clamp(1.5rem, 3vw, 2rem);
+    }
+
+    .carousel-services {
+        gap: 0.625rem;
+    }
+
+    .carousel-container {
+        overflow: hidden;
+        width: 100%;
+    }
+
+    .service-card {
+        min-width: clamp(14rem, 65vw, 18.75rem);
+        padding: 25px 15px;
+        flex-shrink: 1;
+    }
+
+    .card-icon {
+        width: 3.75rem;
+        height: 3.75rem;
+        font-size: 1.625rem;
+        margin-bottom: 15px;
+    }
+
+    .service-card h3 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .service-card p {
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+
+    .card-btn {
+        padding: 8px 18px;
+        font-size: 14px;
+    }
+
+    .carousel-arrow-left,
+    .carousel-arrow-right {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+}

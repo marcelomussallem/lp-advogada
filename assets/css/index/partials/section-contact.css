@@ -1,0 +1,290 @@
+
+.cta-end-section {
+    padding: 40px 0;
+    background: linear-gradient(135deg,
+            var(--bg-dark) 0%,
+            var(--bg-dark-soft) 50%,
+            var(--bg-dark) 100%);
+    position: relative;
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+}
+
+.shine-effect {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(43, 52, 66, 0.2) 0%, transparent 70%);
+    animation: rotateBrilho 15s linear infinite;
+}
+
+@keyframes rotateBrilho {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.sun-rays-bg {
+    position: absolute;
+    top: 50%;
+    right: 10%;
+    width: 300px;
+    height: 300px;
+    transform: translateY(-50%);
+    opacity: 0.15;
+}
+
+.sun-rays-bg::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 150px;
+    height: 150px;
+    background: radial-gradient(circle, var(--brand-300) 0%, transparent 70%);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: pulsoAzul 3s ease-in-out infinite;
+}
+
+@keyframes pulsoAzul {
+
+    0%,
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.3;
+    }
+
+    50% {
+        transform: translate(-50%, -50%) scale(1.2);
+        opacity: 0.5;
+    }
+}
+
+.cta-end-header {
+    text-align: center;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 2;
+}
+
+.cta-end-header h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    color: var(--text-inverse);
+    margin-bottom: 12px;
+    line-height: 1.2;
+    text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+.cta-subtitle {
+    font-size: 20px;
+    color: var(--text-inverse);
+    line-height: 1.6;
+    font-weight: 500;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    position: relative;
+    z-index: 2;
+}
+
+.btn-whatsapp-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(135deg, var(--btn-bg), var(--btn-bg-hover));
+    color: var(--cta-text);
+    padding: 18px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    box-shadow: 0 10px 40px rgba(239, 228, 213, 0.4);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-whatsapp-cta::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn-whatsapp-cta:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.btn-whatsapp-cta:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 50px rgba(239, 228, 213, 0.8);
+}
+
+.btn-whatsapp-cta i {
+    font-size: 24px;
+    position: relative;
+    z-index: 2;
+}
+
+.btn-whatsapp-cta span {
+    position: relative;
+    z-index: 2;
+}
+
+.btn-phone-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(239, 228, 213, 0.15);
+    backdrop-filter: blur(10px);
+    color: var(--brand-300);
+    padding: 18px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    border: 2px solid rgba(239, 228, 213, 0.4);
+    transition: all 0.3s ease;
+}
+
+.btn-phone-cta:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: var(--brand-300);
+    transform: translateY(-3px);
+}
+
+.btn-phone-cta i {
+    font-size: 20px;
+}
+
+.contact-info {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 2px solid rgba(239, 228, 213, 0.4);
+    position: relative;
+    z-index: 2;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--brand-300);
+}
+
+.info-icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(239, 228, 213, 0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: var(--brand-300);
+    flex-shrink: 0;
+}
+
+.info-text {
+    text-align: left;
+}
+
+.info-label {
+    font-size: 13px;
+    opacity: 0.8;
+    margin-bottom: 3px;
+}
+
+.info-value {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+
+/* mobile e tablet até 1024px */
+@media (max-width: 62.5rem) {
+    .cta-end-section {
+        padding: 40px 0;
+    }
+
+    .cta-end-header {
+        margin-bottom: 20px;
+    }
+
+    .cta-end-header h2 {
+        font-size: clamp(28px, 5vw, 36px);
+        margin-bottom: 10px;
+    }
+
+    .cta-subtitle {
+        font-size: 18px;
+        padding: 0 5%;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .btn-whatsapp-cta,
+    .btn-phone-cta {
+        width: 100%;
+        justify-content: center;
+        padding: 16px 30px;
+    }
+
+    .btn-whatsapp-cta {
+        font-size: 17px;
+    }
+
+    .btn-phone-cta {
+        font-size: 15px;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        margin-top: 30px;
+        padding-top: 20px;
+    }
+
+    .info-item {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .sun-rays-bg {
+        display: none;
+    }
+}

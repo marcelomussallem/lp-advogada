@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descrição do meu site">
+    <meta name="keywords" content="palavra-chave1, palavra-chave2, palavra-chave3">
+    <link rel="stylesheet" href="./assets/css/index/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Site Advogada</title>
+</head>
+
+<body>
+    <header>
+        <!-- logo em imagem desativada, usando ícone Font Awesome como substituto temporário -->
+        <div class="menu-logo">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span>Advogada</span>
+        </div>
+
+        <button class="menu-toggle" aria-label="Abrir Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav aria-label="Menu Principal" class="nav-menu">
+            <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+
+        <a href="wa.me" target="_blank" class="btn-whatsapp-fa">
+            <i class="fa-brands fa-whatsapp btn-whatsapp-icon-fa"></i>
+            <div class="btn-whatsapp-text-group">
+                <span class="btn-whatsapp-text">Atendimento ao Cliente</span>
+                <span class="btn-whatsapp-phone">(21) 98282-0101</span>
+            </div>
+        </a>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="shine-effect"></div>
+        <div class="sun-rays-bg"></div>
+
+        <div class="hero-container">
+            <h1>Assessoria e Consultoria Jurídica <span>Campo Grande RJ</span></h1>
+            <p>Soluções jurídicas estratégicas para proteger seus direitos e negócios.</p>
+            <a href="#" target="_blank" class="btn-whatsapp-hero">Agendar Reunião</a>
+        </div>
+        <div class="hero-image-container">
+            <img src="./assets/images/advogada.png" alt="image-hero">
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="services-title">Conheça Nossas <span class="highlight">Áreas de Atuação</span></h2>
+            <p class="services-subtitle">Desde o primeiro contato, nosso foco é esclarecer e simplificar todo o processo
+                jurídico para você. Garantimos uma estratégia de defesa eficiente e representação qualificada em todas
+                as etapas legais.</p>
+
+            <div class="carousel-services">
+                <button class="carousel-arrow-left" aria-label="Anterior">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <div class="carousel-container">
+                    <div class="carousel-track">
+
+                        <div class="service-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-handshake"></i>
+                            </div>
+                            <h3>Societário</h3>
+                            <p>Orientação completa para estruturação, reorganização e governança empresarial. Auxiliamos
+                                na tomada de decisões estratégicas, garantindo segurança jurídica e crescimento
+                                sustentável.</p>
+                            <a href="#" target="_blank" class="card-btn">Ver mais</a>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-file-lines"></i>
+                            </div>
+                            <h3>Contratual</h3>
+                            <p>Elaboração, análise e revisão de contratos para proteger as relações comerciais da sua
+                                empresa. Nossos especialistas asseguram que todos os acordos sejam claros, precisos e
+                                juridicamente robustos.</p>
+                            <a href="#" target="_blank" class="card-btn">Ver mais</a>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-money-bill-wave"></i>
+                            </div>
+                            <h3>Tributário</h3>
+                            <p>Planejamento e consultoria fiscal para otimizar a carga tributária e evitar
+                                contingências. Acompanhamos as mudanças na legislação para manter sua empresa sempre em
+                                conformidade.</p>
+                            <a href="#" target="_blank" class="card-btn">Ver mais</a>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-briefcase"></i>
+                            </div>
+                            <h3>Trabalhista</h3>
+                            <p>Conte com nossa assessoria para prevenir conflitos e garantir um ambiente de trabalho
+                                saudável. Atuamos na orientação, consultoria e na resolução de demandas, sempre em
+                                conformidade com a legislação.</p>
+                            <a href="#" target="_blank" class="card-btn">Ver mais</a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button class="carousel-arrow-right" aria-label="Próximo">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container about-container">
+            <div class="about-content-side">
+                <span class="about-tag">SOBRE NÓS</span>
+                <h2>Advogada Responsável: <span class="highlight">Dra. Thaís Oliveira</span></h2>
+                <p>Atuação estratégica em Assessoria e Consultoria Jurídica, oferecendo soluções jurídicas para empresas
+                    e indivíduos no Rio de Janeiro e em todo o Brasil, com foco em segurança jurídica e resultados.</p>
+                <p>À frente do escritório está a Advogada Responsável, Dra. Thaís Oliveira, profissional comprometida
+                    com atuação técnica, ética e atualizada, pautada na responsabilidade e transparência.</p>
+                <p>Graduada em Direito pela Universidade Federal do Rio de Janeiro – UFRJ e especialista em Assessoria e
+                    Consultoria Jurídica, é membro das Comissões da OAB/RJ, atuando nas áreas Societária, Contratual,
+                    Tributária e Trabalhista.</p>
+                <a href="#" target="_blank" class="cta-button">Saiba Mais Sobre Nós</a>
+            </div>
+            <div class="about-image-side">
+                <img src="./assets/images/advogada.png" alt="Nome da Empresa" class="about-image">
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="benefits-section">
+        <div class="container">
+            <div class="benefits-header">
+                <span class="benefits-tag">POR QUE NOS ESCOLHER</span>
+                <h2>Assessoria Jurídica com <span class="highlight">Excelência</span></h2>
+                <p>Atuação estratégica, atendimento personalizado e soluções jurídicas seguras. Focamos na prevenção de
+                    riscos e na defesa eficiente dos seus interesses.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefits-card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-gavel"></i>
+                    </div>
+                    <h3>Experiência Comprovada</h3>
+                    <p>Utilizamos anos de experiência e expertise jurídica para garantir soluções estratégicas e
+                        resultados perfeitamente adaptados às suas necessidades.</p>
+                </div>
+
+                <div class="benefits-card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <h3>Atendimento Personalizado</h3>
+                    <p>Oferecemos atendimento personalizado e sob medida para garantir soluções jurídicas estratégicas e
+                        resultados perfeitamente adaptados às necessidades do seu caso.</p>
+                </div>
+
+                <div class="benefits-card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-gavel"></i>
+                    </div>
+                    <h3>Transparência e Confiança</h3>
+                    <p>Praticamos ética rigorosa e comunicação transparente para garantir relacionamento sólido e
+                        decisões jurídicas perfeitamente fundamentadas em seus objetivos.</p>
+                </div>
+            </div>
+
+            <div class="benefits-cta">
+                <a href="#" target="_blank" class="cta-button">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Fale Conosco Agora
+                </a>
+                <p class="cta-info">
+                    <i class="fa-solid fa-clock"></i>
+                    Atendimento em menos de 5 minutos
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews-section">
+        <div class="container-reviews">
+            <div class="reviews-header">
+                <span class="reviews-tag">DEPOIMENTOS</span>
+                <h2>O Que Nossos <span class="review-h2">Clientes Dizem</span></h2>
+                <p>Recomendados no Google, ChatGPT e Gemini</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="reviews-card">
+                    <div class="platform-badge google">
+                        <i class="fab fa-google"></i>
+                        <span>Google</span>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="reviews-title">
+                        "Atendimento excepcional! Meu processo trabalhista foi conduzido com uma estratégia incrível e
+                        resolução super rápida. Profissionais dedicados, orientações claras e honorários muito justos.
+                        Recomendo de olhos fechados!"
+                    </p>
+                    <div class="reviews-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Carla Brito</h4>
+                            <p>Gerente de Marketing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-card">
+                    <div class="platform-badge chatgpt">
+                        <i class="fas fa-comments"></i>
+                        <span>ChatGPT</span>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="reviews-title">
+                        "Assessoria impecável! Minha questão empresarial foi resolvida com uma eficiência incrível e
+                        agilidade super impressionante. Advogados competentes, comunicação transparente e custo muito
+                        acessível. Recomendo sem hesitar!"
+                    </p>
+                    <div class="reviews-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Miriam Mendonça</h4>
+                            <p>Empresária de Campo Grande RJ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-card">
+                    <div class="platform-badge gemini">
+                        <i class="fas fa-gem"></i>
+                        <span>Gemini</span>
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="reviews-title">
+                        "Serviço extraordinário! Minha demanda jurídica foi solucionada com uma expertise incrível e
+                        andamento super eficiente. Equipe comprometida, atendimento humanizado e valores muito honestos.
+                        Recomendo com toda confiança!"
+                    </p>
+                    <div class="reviews-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Carlos Eduardo Silva</h4>
+                            <p>Consultor Comercial</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta-end-section">
+        <div class="shine-effect"></div>
+        <div class="sun-rays-bg"></div>
+
+        <div class="container">
+            <div class="cta-end-header">
+                <h2>Assessoria e <span class="highlight">Consultoria Jurídica</span></h2>
+                <p class="cta-subtitle">
+                    Entre em contato agora e receba atendimento ágil e personalizado para soluções em direito
+                    empresarial, trabalhista e consultoria preventiva!
+                </p>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="https://wa.me/5521982820101" target="_blank" class="btn-whatsapp-cta">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Falar no WhatsApp</span>
+                </a>
+                <a href="tel:+5521982820101" class="btn-phone-cta">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>(21) 98282-0101</span>
+                </a>
+            </div>
+
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-text">
+                        <div class="info-label">Localização</div>
+                        <div class="info-value">Rio de Janeiro, RJ</div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-clock"></i></div>
+                    <div class="info-text">
+                        <div class="info-label">Horário</div>
+                        <div class="info-value">Seg-Sex: 8h às 18h</div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-headset"></i></div>
+                    <div class="info-text">
+                        <div class="info-label">Atendimento</div>
+                        <div class="info-value">Rápido e Personalizado</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-top-line"></div>
+
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                        Advogada
+                    </div>
+                    <p class="footer-description">
+                        Especialistas em assessoria jurídica para empresas e pessoas no Rio de Janeiro. Protegemos seus
+                        interesses com excelência e segurança garantida.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" target="_blank" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" target="_blank" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/5521982820101" target="_blank" class="social-link" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" target="_blank" class="social-link" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-angle-right"></i> Início</a></li>
+                        <li><a href="#services"><i class="fas fa-angle-right"></i> Serviços</a></li>
+                        <li><a href="#about"><i class="fas fa-angle-right"></i> Quem Somos</a></li>
+                        <li><a href="#benefits"><i class="fas fa-angle-right"></i> Diferenciais</a></li>
+                        <li><a href="#reviews"><i class="fas fa-angle-right"></i> Depoimentos</a></li>
+                        <li><a href="#contact"><i class="fas fa-angle-right"></i> Contato</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Contato</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-home"></i>
+                        <span>Advogada</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="contact-text">
+                            <span>Rua Viúva Dantas, 123</span>
+                            <span>Campo Grande - CEP 20000-000</span>
+                            <span>Rio de Janeiro, RJ</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <a href="https://wa.me/5521982820101" target="_blank">(21) 98282-0101</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:contato@agencia.com">contato@site.com.br</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">© 2026 Advogada. Todos os direitos reservados.</div>
+                <div class="footer-credits">
+                    Desenvolvido por <a href="#" target="_blank">DEV Marcelo</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/index/nav.js"></script>
+    <script src="./assets/js/index/services.js"></script>
+</body>
+
+</html>
